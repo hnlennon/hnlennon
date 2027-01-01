@@ -21,9 +21,13 @@
 <p align="center">
   <img src="./funnyjohn.gif" width="250"> 
 </p>
+<p align="center">
+this is me ↑ . ok sorry 
+</p>
+
 
 <p align="center">
-⋆𐙚₊˚⊹♡
+───────────⋆𐙚₊˚⊹♡───────────
 </p>
 
 <p align="center">
@@ -31,7 +35,9 @@
 </p>
 
 <p align="center">
-────────────୨ৎ────────────
+" 𝐃 𝐧 𝐢 : Homophobic ppl, transphobic ppl, Z00philes, racist ppl, sexist ppl, xenophobic ppl, , pdf supporters, bullying supporters, toxic people, manipulative ppl, ppl who constantly lie, ppl who disrespect boundaries, ppl who don't respect privacy, ppl who pressure others, ppl who enjoy causing drama, ppl who spread false rumors, ppl who make fun of others' insecurities, ppl who think everything is a competition, ppl who can't accept criticism, ppl who refuse to apologize, ppl who guilt-trip others & ppl who constantly seek attention by hurting others. "
+</p>
+<p align="center"> ────────────୨ৎ────────────
 </p>
 
 <p align="center">
@@ -44,7 +50,7 @@
 
 <p align="center">
 
-  𝐌 𝘺 𝙛𝙖𝙫𝙤𝙧𝙞𝙩𝙚 𝘴𝘰𝘯𝘨𝘴 🎧♡  ↻ ◁  I I  ▷ ↺
+  𝐌 𝘺 𝘧𝘢𝘷𝘰𝘳𝘪𝘵𝘦 𝘴𝘰𝘯𝘨𝘴 🎧♡  ↻ ◁  I I  ▷ ↺ 
  
 
   <br><br>
@@ -72,6 +78,22 @@
   <p align="center">
   <img src="./johnlennon.gif" width="300"> 
 </p>
+
+<p align="center">
+"𝐖 𝘦 𝘢𝘭𝘭 𝘭𝘪𝘴𝘵𝘦𝘯 𝘵𝘰 𝑫 𝘦𝘢𝘵𝘩 𝑴 𝘦𝘵𝘢𝘭..."   
+</p>
+
+<p align="center">
+" 𝐂 𝘢𝘭𝘭𝘪𝘯𝘨 𝘢𝘭𝘭 𝘮𝘺 𝘭𝘰𝘷𝘦𝘭𝘪𝘦𝘴... '𝐂 𝘢𝘶𝘴𝘦 𝘐 𝘤𝘢𝘯'𝘵 𝘨𝘦𝘵 𝘢 𝘩𝘰𝘭𝘥 𝘰𝘧 𝒚𝒐𝒖..."  
+</p>
+
+<p align="center">
+" 𝐃 𝘪𝘻 𝘱𝘢𝘳𝘢 𝘦𝘭𝘢, 𝘨𝘳𝘢ç𝘢𝘴 𝘢 𝘦𝘭𝘢 𝘰 𝘴𝘰𝘭...𝘯𝘶𝘯𝘤𝘢 𝘴𝘦 𝑎𝑝𝑎𝑔𝑜𝑢... 𝘱𝘢𝘳𝘢 𝘮𝘦𝘯𝘪𝘯𝘢 𝘲𝘶𝘦 𝘯ã𝘰 𝘳𝘪𝘮𝘢𝘷𝘢 𝘰 𝑑𝑜𝑟..." 
+</p>
+
+<p align="center">
+" 𝐂 𝘭𝘰𝘴𝘦𝘳... 𝐋 𝘦𝘵 𝘮𝘦 𝘸𝘩𝘪𝘴𝘱𝘦𝘳 𝘪𝘯 𝘺𝘰𝘶𝘳 𝘦𝘢𝘳...𝐈 '𝘮 𝘪𝘯 𝑙𝑜𝑣𝑒 𝘸𝘪𝘵𝘩 𝑦𝑜𝑢!..." ʚ♡⃛ɞ
+</p>
  
   <p align="center">
   ────୨ৎ────
@@ -82,20 +104,15 @@
 </p>
 
 </p>
+
+
 <p align="center">
-  𝐓 𝘩𝘢𝘯𝘬𝘴 𝘧𝘰𝘳 𝘷𝘪𝘴𝘪𝘵𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘧𝘪𝘭𝘦! <p align="center">
+   𝐓 𝘩𝘢𝘯𝘬𝘴 𝘧𝘰𝘳 𝘷𝘪𝘴𝘪𝘵𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘧𝘪𝘭𝘦! 
+   <p align="center">
   <br>
-  ʚ(꒪ˊ꒳ˋ꒪)ɞ
+  ᜊ(꒪ˊ꒳ˋ꒪)ᜊ
 </p>
 
 <p align="center">
   <img src="./Sillykitty.gif" width="150">
-</p>
-
-<p align="center">
-"  𝐖 𝘪𝘭𝘭 𝘺𝘰𝘶 𝘦𝘷𝘦𝘳 𝘭𝘰𝘷𝘦 𝘮𝘦 𝑏𝑎𝑐𝑘 ? " 
-</p>
-
-<p align="center">
-  <img src="./johnandpaul.jpg" width="250">
 </p>
