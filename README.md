@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  ────୨ৎ────
+────────────୨ৎ────────────
 </p>
 
 <p align="center">
@@ -94,4 +94,8 @@
 
 <p align="center">
 "  𝐖 𝘪𝘭𝘭 𝘺𝘰𝘶 𝘦𝘷𝘦𝘳 𝘭𝘰𝘷𝘦 𝘮𝘦 𝑏𝑎𝑐𝑘 ? " 
-  
+</p>
+
+<p align="center">
+  <img src="./johnandpaul.jpg" width="250">
+</p>
