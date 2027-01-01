@@ -1,9 +1,10 @@
-<p align="center">
-  <img src="./Cloud.gif" width="100%">
-</p>
 
 <p align="center">
   <img src="./lildummyjohn.jpg" width="250">
+</p>
+
+<p align="center">
+<img src="./Cloud.gif" width="100%">
 </p>
 
 # 𝓛 𝑒𝑛𝑛𝑜𝑛/𝓛 𝑒𝑛
