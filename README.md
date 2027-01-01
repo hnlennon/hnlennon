@@ -72,7 +72,3 @@
 <p align="center">
   <img src="./johnlennon.gif" width="300">
 </p>
-
-<p align="center">
-  <img src="./sillykitty.gif" width="150">
-</p>
