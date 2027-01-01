@@ -24,12 +24,46 @@
 </p>
 
 <p align="center">
-  <img src="./johnlennon.gif" width="300">
+  <img src="./Disco.gif" width="300">
 </p>
 
+  
+
+<p align="center">
+
+  M y  f a v o r i t e  s o n g s  🎧♡
+
+  <br><br>
+<p align="center">
+  
+  ♪ <a href="https://open.spotify.com/search/D%20E%20A%20T%20H%20M%20E%20T%20A%20L%20Panchiko">D E A T H M E T A L — Panchiko</a>
+
+
+  <br>
+
+  ♪ <a href="https://open.spotify.com/search/Calling%20All%20My%20Lovelies%20Bruno%20Mars">Calling All My Lovelies — Bruno Mars</a>
+  
+  <br>
+
+  ♪ <a href="https://open.spotify.com/search/Viva%20n%C3%A3o%20mais%20Freddie%20Dred">Viva não mais — Freddie Dred</a>
+
+  <br>
+
+  ♪ <a href="https://open.spotify.com/search/Do%20You%20Want%20To%20Know%20A%20Secret%20The%20Beatles">Do You Want To Know A Secret — The Beatles</a>
+
+  <br><br>
+</p>
+<p align="center">
+  ────୨ৎ────
+
+</p>
 <p align="center">
   𝐓 𝘩𝘢𝘯𝘬𝘴 𝘧𝘰𝘳 𝘷𝘪𝘴𝘪𝘵𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘧𝘪𝘭𝘦! ♥︎
   <br>
   ʚ(꒪ˊ꒳ˋ꒪)ɞ
 </p>
+<p align="center">
+  <img src="./johnlennon.gif" width="300">
+</p>
 
+  
