@@ -1,10 +1,9 @@
-
 <p align="center">
   <img src="./lildummyjohn.jpg" width="250">
 </p>
 
 <p align="center">
-<img src="./Cloud.gif" width="100%">
+  <img src="./Cloud.gif" width="100%">
 </p>
 
 # 𝓛 𝑒𝑛𝑛𝑜𝑛/𝓛 𝑒𝑛
@@ -60,6 +59,10 @@
 <p align="center">
   ────୨ৎ────
 
+<p align="center">
+  <img src="./Wings.gif" width="300">
+</p>
+
 </p>
 <p align="center">
   𝐓 𝘩𝘢𝘯𝘬𝘴 𝘧𝘰𝘳 𝘷𝘪𝘴𝘪𝘵𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘧𝘪𝘭𝘦! ♥︎
@@ -71,6 +74,5 @@
 </p>
 
 <p align="center">
-  <img src="./Pusheen.gif" width="150">
+  <img src="./sillykitty.gif" width="150">
 </p>
-  
