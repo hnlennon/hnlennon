@@ -35,7 +35,7 @@ this is me ↑ . ok sorry
 </p>
 
 <p align="center">
-" 𝐃 𝐧 𝐢 : Homophobic ppl, transphobic ppl, Z00philes, racist ppl, sexist ppl, xenophobic ppl, pdf supporters, bullying supporters, toxic people, manipulative ppl, ppl who constantly lie, ppl who disrespect boundaries, ppl who don't respect privacy, ppl who pressure others, ppl who enjoy causing drama, ppl who spread false rumors, ppl who make fun of others' insecurities, ppl who think everything is a competition, ppl who can't accept criticism, ppl who refuse to apologize, ppl who guilt-trip others & ppl who constantly seek attention by hurting others. "
+" 𝐃 𝐧 𝐢 : Homophobic ppl, transphobic ppl, Z00philes, racist ppl, sexist ppl, xenophobic ppl, pdf supporters, bullying supporters, toxic people, incest supporters, manipulative ppl, ppl who constantly lie, ppl who disrespect boundaries, ppl who don't respect privacy, ppl who pressure others, ppl who enjoy causing drama, ppl who spread false rumors, ppl who make fun of others' insecurities, ppl who think everything is a competition, ppl who can't accept criticism, ppl who refuse to apologize, ppl who guilt-trip others & ppl who constantly seek attention by hurting others. "
 </p>
 <p align="center"> ────────────୨ৎ────────────
 </p>
