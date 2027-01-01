@@ -19,7 +19,9 @@
 𝐌 𝘺 𝘱𝘦𝘳𝘴𝘰𝘯𝘢𝘭𝘪𝘵𝘺: 𝘐'𝘮 𝘬𝘪𝘯𝘥𝘢 𝘴𝘩𝘺 𝘢𝘵 𝘧𝘪𝘳𝘴𝘵, 𝘣𝘶𝘵 𝘰𝘯𝘤𝘦 𝘐 𝘨𝘦𝘵 𝘵𝘰 𝘬𝘯𝘰𝘸 𝘺𝘰𝘶, 𝘐 𝘵𝘢𝘭𝘬 𝘮𝘰𝘳𝘦. 𝘐’𝘮 𝘧𝘶𝘯𝘯𝘺 (𝘐 𝘨𝘶𝘦𝘴𝘴...), 𝘬𝘪𝘯𝘥, 𝘳𝘦𝘴𝘱𝘦𝘤𝘵𝘧𝘶𝘭, 𝘢𝘯𝘥 𝘧𝘳𝘪𝘦𝘯𝘥𝘭𝘺. (𝘈𝘭𝘴𝘰, 𝘢 𝘣𝘪𝘵 𝘪𝘯𝘵𝘦𝘯𝘴𝘦...) ( ˘ ³˘)♥︎
 
 <p align="center">
-  <img src="./funnyjohn.gif" width="250">
+  <img src="./funnyjohn.gif" width="250"> <p align="center">
+  <img src="./Pusheen.gif" width="150">
+</p>
 </p>
 
 <p align="center">
@@ -57,22 +59,26 @@
   <br><br>
 </p>
 <p align="center">
-  ────୨ৎ────
 
+  <p align="center">
+  <img src="./johnlennon.gif" width="300"> 
+</p>
+ 
+  <p align="center">
+  ────୨ৎ────
+  </p>
+  
 <p align="center">
   <img src="./Wings.gif" width="300">
 </p>
 
 </p>
 <p align="center">
-  𝐓 𝘩𝘢𝘯𝘬𝘴 𝘧𝘰𝘳 𝘷𝘪𝘴𝘪𝘵𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘧𝘪𝘭𝘦! ♥︎
+  𝐓 𝘩𝘢𝘯𝘬𝘴 𝘧𝘰𝘳 𝘷𝘪𝘴𝘪𝘵𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘧𝘪𝘭𝘦! <p align="center">
   <br>
   ʚ(꒪ˊ꒳ˋ꒪)ɞ
 </p>
-<p align="center">
-  <img src="./johnlennon.gif" width="300">
-</p>
 
 <p align="center">
-  <img src="./sillykitty.gif" width="150">
+  <img src="./Sillykitty.gif" width="150">
 </p>
