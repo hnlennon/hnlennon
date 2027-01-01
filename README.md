@@ -38,7 +38,9 @@
   <img src="./Disco.gif" width="300">
 </p>
 
-  
+<p align="center">
+ ⊱ ────── {.⋅ ♫ ⋅.} ───── ⊰
+</p> 
 
 <p align="center">
 
@@ -89,3 +91,7 @@
 <p align="center">
   <img src="./Sillykitty.gif" width="150">
 </p>
+
+<p align="center">
+"  𝐖 𝘪𝘭𝘭 𝘺𝘰𝘶 𝘦𝘷𝘦𝘳 𝘭𝘰𝘷𝘦 𝘮𝘦 𝑏𝑎𝑐𝑘 ? " 
+  
