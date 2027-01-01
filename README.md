@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./Cloud.gif" width="100%">
+</p>
 
 <p align="center">
   <img src="./lildummyjohn.jpg" width="250">
@@ -66,4 +69,7 @@
   <img src="./johnlennon.gif" width="300">
 </p>
 
+<p align="center">
+  <img src="./Pusheen.gif" width="150">
+</p>
   
