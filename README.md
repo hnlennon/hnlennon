@@ -36,7 +36,8 @@
 
 <p align="center">
 
-  M y  f a v o r i t e  s o n g s  🎧♡
+  𝐌 𝘺 𝙛𝙖𝙫𝙤𝙧𝙞𝙩𝙚 𝘴𝘰𝘯𝘨𝘴 🎧♡ ↻ ◁ II ▷ ↺
+ 
 
   <br><br>
 <p align="center">
